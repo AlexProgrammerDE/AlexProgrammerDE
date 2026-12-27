@@ -13,8 +13,6 @@
 
 - ⚡ Fun fact **I love Minecraft 💖**
 
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexprogrammerde&layout=compact&theme=dark"></p>
-                         
-<p align="center"><img align="center" src="https://github-readme-stats.vercel.app/api?username=alexprogrammerde&show_icons=true&theme=dark"></p>
+[Browse my repositories](https://github.com/AlexProgrammerDE?tab=repositories)
 
 <p align="center"><a href="https://spotify-github-profile.kittinanx.com/api/view?uid=songraper&redirect=true"><img align="center" src="https://spotify-github-profile.kittinanx.com/api/view?uid=songraper&cover_image=true&theme=default"><a/></p>
